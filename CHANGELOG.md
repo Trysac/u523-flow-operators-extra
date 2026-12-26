@@ -9,4 +9,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Added the Flow operators `chunkedBySize`, `windowed`, `chunkedBySizeOrTime`, `throttleFirst` and `throttleLatest`, which flush pending data before a source failure and propagate cancellation, tested on virtual time.
 - Initial project structure from the factory utility template.
