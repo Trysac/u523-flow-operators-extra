@@ -1,16 +1,15 @@
 # flow-operators-extra
 
-> Kotlin Flow operators the standard library lacks: windows, batches by size or time and throttling, tested on virtual time Kotlin library `io.github.trysac:flow-operators-extra`, package
-> `io.github.trysac.flow_operators_extra`, MIT licensed, Kotlin 2 on Java >= 21, standard library only.
+> Kotlin Flow operators the standard library lacks: windows, batches by size or time and throttling, tested on virtual time. Kotlin library `io.github.trysac:flow-operators-extra`, package `io.github.trysac.flow_operators_extra`, MIT licensed, Kotlin 2 on Java 21 or newer, depends on kotlinx-coroutines-core only. Not published to a registry; install from the repository as an included build.
 
 ## Docs
 
-- [README](README.md): problem, install, usage example
-- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
-- [Architecture](docs/ARCHITECTURE.md): shape of the library and its public API
-- [Testing](docs/TESTING.md): how to run and extend the tests
+- [README](README.md): problem, install, usage example, public API, verification commands
+- [Architecture](docs/ARCHITECTURE.md): design of the library and its public API
+- [Security](docs/SECURITY.md): threat model, defended and not defended
+- [Testing](docs/TESTING.md): how to run the tests and what each test file covers
 
 ## Optional
 
-- [Stack](docs/STACK.md): tools used and discarded
-- [Changelog](CHANGELOG.md): release history
+- [Project](docs/PROJECT.md): objective, scope and effort record
+- [Stack](docs/STACK.md): tools used

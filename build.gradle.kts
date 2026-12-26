@@ -7,6 +7,7 @@ import org.gradle.api.tasks.testing.logging.TestLogEvent
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
+    `java-library`
     kotlin("jvm") version "2.4.21"
     id("com.diffplug.spotless") version "8.11.0"
     id("io.gitlab.arturbosch.detekt") version "1.23.8"
@@ -15,7 +16,8 @@ plugins {
 
 group = "io.github.trysac"
 version = "0.1.0"
-description = "Kotlin Flow operators the standard library lacks: windows, batches by size or time and throttling, tested on virtual time"
+description =
+    "Kotlin Flow operators the standard library lacks: windows, batches by size or time and throttling, tested on virtual time"
 
 // Build output; the gates image moves it out of the mounted repository (FABRICA_BUILD_DIR).
 providers.environmentVariable("FABRICA_BUILD_DIR").orNull?.takeIf { it.isNotEmpty() }?.let {
@@ -50,6 +52,8 @@ dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
     testImplementation("net.jqwik:jqwik:1.10.2")
+    api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.11.0")
 }
 
 // CI-only conformance tier: tests tagged @Tag("conformance") run only when FABRICA_CI=1 (the CI
